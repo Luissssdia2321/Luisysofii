@@ -39,7 +39,7 @@ const surprises = [
   {
     title: 'Nuestra primera salida 🩶🎬',
     type: 'video',
-    file: 'dia4.mp4',
+    file: 'videosofisalida.mp4',
     text: 'Nuestra primera salida ha sido ir a cine y, desde ese momento, no hemos dejado de ir. Sé que es nuestra salida favorita porque es simplemente estar tú y yo juntos. No recuerdo cuál película nos vimos, pero sí recuerdo que la disfrutamos porque simplemente éramos nosotros. Ese día estaba bastante nervioso porque no sabía cómo la íbamos a pasar. Así mismo me pasó el primer día que viniste a mi casa, no sabía qué íbamos a hacer, cómo la íbamos a pasar ni cómo nos íbamos a divertir. Pero simplemente siendo nosotros siempre la pasamos maravilloso, y me alegra muchísimo que sea así. Espero que eso jamás cambie y que tengamos muchas más salidas juntos, cada una mejor y diferente que la anterior, pero que siempre la disfrutemos y seamos los más felices. Te amo inmensamente, mi niña, y espero que todavía nos queden muchísimas películas por ver, lugares por conocer y recuerdos por construir juntitos. Nos vimos destino final la primera vez que fuimos a cine ya recordé te amo'
   },
   {
@@ -82,7 +82,7 @@ const surprises = [
   {
     title: 'mi collage',
     type: 'image',
-    file: 'dia8.jpg',
+    file: 'Gemini_Generated_Image_2q6dld2q6dld2q6d.jpg',
     text: 'Me encanta tu forma de hacer que hasta los días normales sean especiales.'
   },
   {
@@ -104,13 +104,13 @@ const surprises = [
   {
     title: 'tu canción',
     type: 'image',
-    file: 'dia10.jpg',
+    file: 'ab67616d0000b27333e3e817150c9046d61aaa47.jpg',
     text: 'Bueno amorcito este día simplemente te quiero recordad lo mucho que te amo a través de una carta yo se que siempre te las hago que siempre empiezan con un te amo y que puede que a veces te diga lo mismo pero es que en todas me gusta recordarte que te amo y que eres la mujer de mi vida y que espero con todo mi corazón que jamás me faltes y que podamos pasar todos los diciembres que nos quedan juntos unos con mejores regalos claro amrocito pero que mejor regalo que el de estar juntitos todos los días de nuestras vidas y ni dejar de ser feliz jamás  Te amo inmensamente y se que en el futuro te daré todos los regalos que quieras porq me voy a esforzar para ser el el mejor en lo que haga y darnos una hermosa vida feliz te amo muchote y espero siempre estés a mi lado amándome y estando incondicionalmente para mí así como yo lo estaré para ti espero todos los diciembres estemos juntos porq eso quiere decir que pasamos todo el año juntos felices y haciendo lo que más nos gusta que es armarnos inmensamente y espero que te esté gustando hasta ahora el pequeño calendario que estás abriendo te amo inmensamente una pequeña carta para no aburrirte con tanto que tengan para decirte y que te dure toda la vida nos vemos en una próxima cartica te amo Sofi reb🩶'
   },
   {
     title: 'Porq es importante para mí',
     type: 'image',
-    file: 'dia11.jpeg',
+    file: 'WhatsApp Image 2026-12-03 at 7.28.34 PM.jpeg',
     text: 'Amor, sé que el título es un poquito raro, pero lo digo más que todo porque ese número es el del día en que tú naciste, mi niña. Desde que supe esa fecha, se convirtió en una de las más importantes para mí, amorcito. Porque ¿cómo no amar el día en que nació el amor de mi vida? Es imposible no hacerlo. Le doy gracias a Dios por haber permitido que una niña tan especial, maravillosa, hermosa e increíble llegara a mi vida. Y espero de todo corazón que nunca te vayas de ella, amorcito mío. Por esa razón, ese número es tan importante para mí. Porque detrás de él está una de las personas más bonitas que la vida me ha permitido conocer. Siempre lo llevaré presente conmigo y siempre será una fecha especial para mí. Y quiero que sepas que cada vez que llegue ese día, estaré ahí para recordarte lo mucho que te amo, lo afortunado que me siento de tenerte y lo feliz que me hace celebrar que un día como ese llegaste al mundo.'
   },
   {

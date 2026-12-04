@@ -46,7 +46,7 @@ seguiremos eligiéndonos con todo el corazón
 Tú y yo, juntitos, sin mirar atrás,
 cumpliendo nuestros sueños y amándonos cada día más`
   },
- {title:'Nuestro comienzo ',type:'text',text:'Sé que te encanta escuchar esta historia y estoy seguro de que te la sabes de memoria: yo te parecía lindo, tú me parecías hermosa y yo lo decía, hasta dije que serías mi novia y pues ahora en el futuro serás mi esposa. Y entre miradas y sonrisas comenzó algo maravilloso, amorcito de mi vida, que sin darnos cuenta fue escalando sentimientos; la verdad, como sabes, quedé enamorado cuando entendiste completamente mi locura, amorcito —sabes por qué lo digo, por ese raro cruce en el que yo estaba gritando y me puse a molestarte y tú simplemente me seguiste la corriente, amorcito—, también el día del halago que te hice, que jamás olvidaré, que hizo que obviamente te enamoraras más de mí. Pero qué curioso, amor de mi vida, pensábamos que todo era una simple tontería hasta que llegó aquel beso tan especial que hizo comenzar nuestra historia, tan bonita y sin igual, con muchos bajos y altos pero que jamás cambiaría por nada; si pudiera, simplemente arreglaría algunas cositas para no hacerte sufrir, mi niña. Es una historia que algún día les contaremos a nuestros hijos y nietos, mientras recordaremos todo lo que pasamos para llegar a ese momento sin imaginar las cosas tan lindas que nos esperaban. Y ojalá, mi princesa, podamos llegar hasta allá, aunque sé que el camino sus dificultades tendrá, pero si nos amamos y cuidamos nuestro amor, sé que llegaremos juntos mucho más lejos, mi corazón. Te amo muchote, mi pedacito de cielo 🩶.'},
+ {title:'Nuestro comienzo ',type:'text',text:'Sé que te encanta escuchar esta historia y estoy seguro de que te la sabes de memoria: yo te parecía lindo, tú me parecías hermosa y yo lo decía, hasta dije que serías mi novia y pues ahora en el futuro serás mi esposa. Y entre miradas y sonrisas comenzó algo maravilloso, amorcito de mi vida, que sin darnos cuenta fue escalando sentimientos; la verdad, como sabes, quedé enamorado cuando entendiste completamente mi locura, amorcito —sabes por qué lo digo, por ese raro cruce en que yo estaba gritando y me puse a molestarte y tú simplemente me seguiste la corriente, amorcito—, también el día del halago que te hice, que jamás olvidaré, que hizo que obviamente te enamoraras más de mí. Pero qué curioso, amor de mi vida, pensábamos que todo era una simple tontería hasta que llegó aquel beso tan especial que hizo comenzar nuestra historia, tan bonita y sin igual, con muchos bajos y altos pero que jamás cambiaría por nada; si pudiera, simplemente arreglaría algunas cositas para no hacerte sufrir, mi niña. Es una historia que algún día les contaremos a nuestros hijos y nietos, mientras recordaremos todo lo que pasamos para llegar a ese momento sin imaginar las cosas tan lindas que nos esperaban. Y ojalá, mi princesa, podamos llegar hasta allá, aunque sé que el camino sus dificultades tendrá, pero si nos amamos y cuidamos nuestro amor, sé que llegaremos juntos mucho más lejos, mi corazón. Te amo muchote, mi pedacito de cielo 🩶.'},
  {title:'preguntas sobre mi si sacas más de 8 bueno tienes derecho a pedirme lo que quieras',type:'text',text:'https://psycatgames.com/es/quiz/e51x-htjj-5g97/'},
  {title:'Besitos Virtualess',type:'',file:'',text:''},
  {title:'Cupón para ver doomsday',type:'image',file:'Vale romántico de cine «Doomsday».png', text:''},
@@ -73,9 +73,8 @@ if(enterCalendarBtn&&welcomeScreen&&mainCalendar){
 
 for(let day=1;day<=24;day++){
  const btn=document.createElement('button');btn.className='door';btn.textContent=day;
- const unlocked=PREVIEW||(today.getMonth()===11&&today.getDate()>=day);
- if(!unlocked){btn.classList.add('locked');btn.textContent='🔒';btn.title='Esta sorpresa se abre el '+day+' de diciembre';}
- else {btn.addEventListener('click',()=>openDay(day));}
+ const unlocked=true;
+ btn.addEventListener('click',()=>openDay(day));
  calendar.appendChild(btn);
 }
 

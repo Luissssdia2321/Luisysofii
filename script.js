@@ -4,7 +4,7 @@ const surprises = [
   {
     title: 'Un comienzo bonito',
     type: 'image',
-    file: 'Sofiylucho.jpeg',
+    file: 'dia1.jpeg',
     text: 'Bueno, Sofi, bienvenida a diciembre quizás no sea el calendario de que quisieras tener, pero está hecho con muchísimo amor y cariño. Durante estos 24 días encontrarás en este calendario pequeños pedacitos de mi gran amor por ti. No son 24 regalos los cuales si tendrás en el futuro pero en esta ocasión son 24 razones para recordarte lo especial que eres en mi vida, lo importante que siempre has sido y lo mucho que significas para mí. Te amo inmensamente y espero que estés totalmente lista para todo lo que se te viene. Sé que no te gusta mucho esperar, pero créeme que puede que la espera valga la pena y que disfrutes esta linda, creativa y amorosa idea que preparé para ti. Espero que cada día encuentres algo que te saque una sonrisa y te recuerde cuánto te amo. Con muchísimo amor, para ti 🩶❤️'
   },
   {
@@ -33,14 +33,13 @@ const surprises = [
   {
     title: 'Tu playlist, topi 🩶',
     type: 'image',
-    file: 'Resultado del análisis 1.png
-',
+    file: 'dia3.png',
     text: 'Estas canciones te las dedico y puede que sean más con el pasar del tiempo. Te amo inmensamente y espero que esta sea una de tus playlists favoritas. Espero que disfrutes todas estas canciones que escogí especialmente para ti y que me hacen pensar simplemente en lo hermoso que es tenerte en mi vida. espero que eso pienses cada vez que las escuches, que recuerdes lo mucho que te amo y lo feliz que me hace tenerte conmigo. Cada canción tiene un pedacito de lo que siento por ti y espero que, cada vez que las escuches, encuentres una razón más para sonreír. Te amo inmensamente, mi niña'
   },
   {
     title: 'Nuestra primera salida 🩶🎬',
     type: 'video',
-    file: 'videosofisalida.mp4',
+    file: 'dia4.mp4',
     text: 'Nuestra primera salida ha sido ir a cine y, desde ese momento, no hemos dejado de ir. Sé que es nuestra salida favorita porque es simplemente estar tú y yo juntos. No recuerdo cuál película nos vimos, pero sí recuerdo que la disfrutamos porque simplemente éramos nosotros. Ese día estaba bastante nervioso porque no sabía cómo la íbamos a pasar. Así mismo me pasó el primer día que viniste a mi casa, no sabía qué íbamos a hacer, cómo la íbamos a pasar ni cómo nos íbamos a divertir. Pero simplemente siendo nosotros siempre la pasamos maravilloso, y me alegra muchísimo que sea así. Espero que eso jamás cambie y que tengamos muchas más salidas juntos, cada una mejor y diferente que la anterior, pero que siempre la disfrutemos y seamos los más felices. Te amo inmensamente, mi niña, y espero que todavía nos queden muchísimas películas por ver, lugares por conocer y recuerdos por construir juntitos. Nos vimos destino final la primera vez que fuimos a cine ya recordé te amo'
   },
   {
@@ -83,7 +82,7 @@ const surprises = [
   {
     title: 'mi collage',
     type: 'image',
-    file: 'Gemini_Generated_Image_2q6dld2q6dld2q6d.jpg',
+    file: 'dia8.jpg',
     text: 'Me encanta tu forma de hacer que hasta los días normales sean especiales.'
   },
   {
@@ -105,13 +104,13 @@ const surprises = [
   {
     title: 'tu canción',
     type: 'image',
-    file: 'ab67616d0000b27333e3e817150c9046d61aaa47.jpg',
+    file: 'dia10.jpg',
     text: 'Bueno amorcito este día simplemente te quiero recordad lo mucho que te amo a través de una carta yo se que siempre te las hago que siempre empiezan con un te amo y que puede que a veces te diga lo mismo pero es que en todas me gusta recordarte que te amo y que eres la mujer de mi vida y que espero con todo mi corazón que jamás me faltes y que podamos pasar todos los diciembres que nos quedan juntos unos con mejores regalos claro amrocito pero que mejor regalo que el de estar juntitos todos los días de nuestras vidas y ni dejar de ser feliz jamás  Te amo inmensamente y se que en el futuro te daré todos los regalos que quieras porq me voy a esforzar para ser el el mejor en lo que haga y darnos una hermosa vida feliz te amo muchote y espero siempre estés a mi lado amándome y estando incondicionalmente para mí así como yo lo estaré para ti espero todos los diciembres estemos juntos porq eso quiere decir que pasamos todo el año juntos felices y haciendo lo que más nos gusta que es armarnos inmensamente y espero que te esté gustando hasta ahora el pequeño calendario que estás abriendo te amo inmensamente una pequeña carta para no aburrirte con tanto que tengan para decirte y que te dure toda la vida nos vemos en una próxima cartica te amo Sofi reb🩶'
   },
   {
     title: 'Porq es importante para mí',
     type: 'image',
-    file: 'WhatsApp Image 2026-12-03 at 7.28.34 PM.jpeg',
+    file: 'dia11.jpeg',
     text: 'Amor, sé que el título es un poquito raro, pero lo digo más que todo porque ese número es el del día en que tú naciste, mi niña. Desde que supe esa fecha, se convirtió en una de las más importantes para mí, amorcito. Porque ¿cómo no amar el día en que nació el amor de mi vida? Es imposible no hacerlo. Le doy gracias a Dios por haber permitido que una niña tan especial, maravillosa, hermosa e increíble llegara a mi vida. Y espero de todo corazón que nunca te vayas de ella, amorcito mío. Por esa razón, ese número es tan importante para mí. Porque detrás de él está una de las personas más bonitas que la vida me ha permitido conocer. Siempre lo llevaré presente conmigo y siempre será una fecha especial para mí. Y quiero que sepas que cada vez que llegue ese día, estaré ahí para recordarte lo mucho que te amo, lo afortunado que me siento de tenerte y lo feliz que me hace celebrar que un día como ese llegaste al mundo.'
   },
   {
@@ -151,13 +150,13 @@ const surprises = [
   {
     title: 'Una canción para nosotros',
     type: 'audio',
-    file: 'Feliz me siento letra - Gunda Merced (Salsa Fever) (Frases en Salsa)(mp3j.cc).mp3',
+    file: 'dia14.mp3',
     text: 'Esta canción no se que dia la escuche y me encanto tanto porque habla de una persona la cual esta enamorado de su enaomrada y creeme que me senti muy identificado y ahora la escucho y en cada momento siempre pienso en ti.❤️'
   },
   {
     title: 'Un video especial',
     type: 'video',
-    file: 'Video Juntos.mp4',
+    file: 'dia15.mp4',
     text: 'Lo guardaré siempre.'
   },
   {
@@ -168,7 +167,7 @@ const surprises = [
   {
     title: 'Foto sorpresa',
     type: 'image',
-    file: 'WhatsApp-Image-2026-12-02-at-5.55.48-PM (1).jpg',
+    file: 'dia17.jpg',
     text: '¿Te acuerdas de este día que alguiennnn llamada thaliana se daño el regalo?'
   },
   {
@@ -179,13 +178,13 @@ const surprises = [
   {
     title: 'Un Pequeño Regalo Para Ti',
     type: 'image',
-    file: 'cupon-de-los-50mil.jpg',
+    file: 'dia19.jpg',
     text: 'Un pequeño regalo de lo que te mereces mi amor, escribeme y te los transfiero.'
   },
   {
     title: 'Un recuerdo',
     type: 'image',
-    file: 'recuerdoo.jpg',
+    file: 'dia20.jpg',
     text: 'Me gustaría repetir este momento mil veces y se que prontoo vendran mas JAJAJA.'
   },
   {
@@ -196,7 +195,7 @@ const surprises = [
   {
     title: 'Video',
     type: 'video',
-    file: 'WhatsApp Video 2026-12-02 at 6.06.43 PM.mp4',
+    file: 'dia22.mp4',
     text: 'Un recuerdo donde alguien dijo que no me iba a dar el beso pq la estaba grabando.'
   },
   {
@@ -207,7 +206,7 @@ const surprises = [
   {
     title: 'Feliz Navidad Y Cupon De Regalo De Navidad❤️',
     type: 'image',
-    file: 'Regalo-de-navidad.jpg',
+    file: 'dia24.jpg',
     text: 'Feliz Navidad, mi amor. Espero que este pequeño calendario te haya hecho sonreír. Te quiero muchísimo y deseo que sigamos creando recuerdos, riéndonos, acompañándonos y te dejo un pqñoo cuponcito para el regalo que te planee para este dia especial. ❤️'
   }
 ];

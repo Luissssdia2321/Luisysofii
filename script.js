@@ -4,7 +4,7 @@ const surprises = [
   {
     title: 'Un comienzo bonito',
     type: 'image',
-    file: 'dia1.jpeg',
+    file: 'Sofiylucho.jpeg',
     text: 'Bueno, Sofi, bienvenida a diciembre quizás no sea el calendario de que quisieras tener, pero está hecho con muchísimo amor y cariño. Durante estos 24 días encontrarás en este calendario pequeños pedacitos de mi gran amor por ti. No son 24 regalos los cuales si tendrás en el futuro pero en esta ocasión son 24 razones para recordarte lo especial que eres en mi vida, lo importante que siempre has sido y lo mucho que significas para mí. Te amo inmensamente y espero que estés totalmente lista para todo lo que se te viene. Sé que no te gusta mucho esperar, pero créeme que puede que la espera valga la pena y que disfrutes esta linda, creativa y amorosa idea que preparé para ti. Espero que cada día encuentres algo que te saque una sonrisa y te recuerde cuánto te amo. Con muchísimo amor, para ti 🩶❤️'
   },
   {

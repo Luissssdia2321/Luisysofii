@@ -33,7 +33,8 @@ const surprises = [
   {
     title: 'Tu playlist, topi 🩶',
     type: 'image',
-    file: 'Resultado del análisis 1.png',
+    file: 'Resultado del análisis 1.png
+',
     text: 'Estas canciones te las dedico y puede que sean más con el pasar del tiempo. Te amo inmensamente y espero que esta sea una de tus playlists favoritas. Espero que disfrutes todas estas canciones que escogí especialmente para ti y que me hacen pensar simplemente en lo hermoso que es tenerte en mi vida. espero que eso pienses cada vez que las escuches, que recuerdes lo mucho que te amo y lo feliz que me hace tenerte conmigo. Cada canción tiene un pedacito de lo que siento por ti y espero que, cada vez que las escuches, encuentres una razón más para sonreír. Te amo inmensamente, mi niña'
   },
   {

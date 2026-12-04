@@ -61,7 +61,7 @@ cumpliendo nuestros sueños y amándonos cada día más`
 const calendar=document.getElementById('calendar'),modal=document.getElementById('modal');
 const welcomeScreen=document.getElementById('welcomeScreen'),mainCalendar=document.getElementById('mainCalendar'),enterCalendarBtn=document.getElementById('enterCalendarBtn');
 const today=new Date();
-const PREVIEW=true;
+const PREVIEW=false;
 
 if(enterCalendarBtn&&welcomeScreen&&mainCalendar){
  enterCalendarBtn.addEventListener('click',()=>{
@@ -73,8 +73,9 @@ if(enterCalendarBtn&&welcomeScreen&&mainCalendar){
 
 for(let day=1;day<=24;day++){
  const btn=document.createElement('button');btn.className='door';btn.textContent=day;
- const unlocked=true;
- btn.addEventListener('click',()=>openDay(day));
+ const unlocked=PREVIEW||(today.getMonth()===11&&today.getDate()>=day);
+ if(!unlocked){btn.classList.add('locked');btn.textContent='🔒';btn.title='Esta sorpresa se abre el '+day+' de diciembre';}
+ else {btn.addEventListener('click',()=>openDay(day));}
  calendar.appendChild(btn);
 }
 
